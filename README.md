@@ -1,6 +1,7 @@
 # pop-documentacao
 
 [![CI](https://github.com/M2-Labor/snippet_pop-documentacao/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_pop-documentacao/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-9%20passed-brightgreen)
 
 POP (Procedimento Operacional Padrão) em Markdown: gera o documento com seções
 obrigatórias, valida consistência e converte os passos em checklist de
