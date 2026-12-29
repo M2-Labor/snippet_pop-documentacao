@@ -7,6 +7,13 @@ obrigatórias, valida consistência e converte os passos em checklist de
 treinamento. Cobre "POPs técnicos, manuais, fluxos e documentação de
 governança". Stdlib only.
 
+## Em 30 segundos
+
+- **Problema:** conhecimento operacional fica concentrado em pessoas e POPs viram documento desatualizado.
+- **Decisão:** gerar POP com 6 seções obrigatórias, validar seções ausentes e derivar checklist de treinamento dos passos.
+- **Prova:** demo gera POP + checklist; 9 testes offline.
+- **Limitação:** gera Markdown, não versiona nem aplica aprovação do documento.
+
 ## Como rodar
 
 ```bash
